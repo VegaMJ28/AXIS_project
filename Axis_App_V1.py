@@ -1,10 +1,3 @@
-"""AXIS - Personalized Fitness Analysis (everything in one file).
-
-Needs: pip install streamlit pandas
-Run:   python axis_app.py      (or: streamlit run axis_app.py)
-
-Sections: 1) data and scoring  2) workouts and wellness  3) screens  4) artwork
-"""
 import base64
 import hashlib
 import hmac
